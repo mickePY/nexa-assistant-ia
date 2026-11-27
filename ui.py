@@ -30,7 +30,7 @@ with gr.Blocks(title="NEXA — Assistant administratif") as demo:
             with gr.Row():
                 profile=gr.Dropdown(PROFILES,value="Direction",label="Profil simulé (ce n'est pas une authentification réelle)")
                 gr.Markdown("L'assistant ne modifie jamais la base et ne réalise aucun envoi automatique.")
-            chat=gr.Chatbot(type="messages",height=420,label="Conversation")
+            chat=gr.Chatbot(height=420,label="Conversation")
             with gr.Row():
                 message=gr.Textbox(label="Votre question",placeholder="Ex. Quels justificatifs sont en attente ?",scale=8)
                 send=gr.Button("Envoyer",variant="primary",scale=1)
