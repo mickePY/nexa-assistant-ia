@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: nexa-assistant-administratif
+    runtime: docker
+    plan: free
+    autoDeploy: false
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+
